@@ -27,3 +27,7 @@ variable "private_subnet_cidr" {
   type        = string
   default     = "10.0.2.0/24"
 }
+
+variable "assume_role_arn" {
+  default = "arn:aws:iam::339712808680:role/terraform-role"
+}
